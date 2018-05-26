@@ -43,6 +43,9 @@ docker-compose up -d
 
 [odoo](https://note.youdao.com/yws/res/31960/WEBRESOURCEd5ab8cd18c1835ae43005bfbeb37a42b)
 
+设置后出现500-分析应该是数据库错误
+系统中存在多个数据库版本
+
 1、docker-compose up -d 无效
 
 我的方法，重装docker
