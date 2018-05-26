@@ -40,3 +40,5 @@ docker-compose up -d
 我的方法，重装docker
 
 2、yum-config-manager 文件中首行的python要与centos默认的python版本一致（我是设置软连接将python3指向python,而默认的python版本备份为python2，所以文件首行python改为python2）
+
+【参考[Docker 安装 Odoo](https://odoo.net.cn/topic/4621/%E4%BD%BF%E7%94%A8docker5%E5%88%86%E9%92%9F%E5%AE%89%E8%A3%85odoo-%E8%A7%86%E9%A2%91)】
