@@ -39,6 +39,10 @@ docker-compose up -d
 ```
 因为是ssh连接到远程，所以如何本地访问odoo的地址（未解决）
 
+可能原因是防火墙问题，设置安全组规则后
+
+[odoo](https://note.youdao.com/yws/res/31960/WEBRESOURCEd5ab8cd18c1835ae43005bfbeb37a42b)
+
 1、docker-compose up -d 无效
 
 我的方法，重装docker
