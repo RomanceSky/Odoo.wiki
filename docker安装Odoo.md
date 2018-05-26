@@ -31,6 +31,10 @@ cd odoo_training
 docker-compose up -d
 在浏览器中访问 http://localhost:8069
 ```
+界面
+
+[docker-compose up -d](https://note.youdao.com/yws/res/31955/WEBRESOURCE8b9caca30ed69213a84c9126da3f8acd)
+
 我的问题
 ```
 因为是ssh连接到远程，所以如何本地访问odoo的地址（未解决）
